@@ -24,7 +24,7 @@
       <img src="https://raw.githubusercontent.com/PompNetMohammadOfficial/Z-E-U-S/refs/heads/main/photos/bot.png" width="100%" alt="منوی دستیار نصب فعلی">
     </td>
     <td width="20%" valign="middle" align="center">
-      <img src="https://raw.githubusercontent.com/PompNetMohammadOfficial/Z-E-U-S/refs/heads/main/photos/wapp/1.jpg" width="100%" alt="داشبورد مینی‌اپ زئوس">
+      <img src="https://raw.githubusercontent.com/PompNetMohammadOfficial/Z-E-U-S/refs/heads/main/photos/wapp/1.jpg" width="100%" alt="داشبورد مینی‌اپ MASTER YOUSEF WOLF">
     </td>
     <td width="20%" valign="middle" align="center">
       <img src="https://raw.githubusercontent.com/PompNetMohammadOfficial/Z-E-U-S/refs/heads/main/photos/wapp/2.jpg" width="100%" alt="مدیریت پنل‌ها در مینی‌اپ">
@@ -71,7 +71,7 @@
 
 <div align="center">
 
-[⚡️ ویژگی‌های کلیدی](#features) • [🚀 راهنمای دیپلوی سریع](#-راهنمای-دیپلوی-سریع) • [🔎 اسکنر آی‌پی تمیز](#-اسکنر-آی‌پی-تمیز) • [🛡️ پروکسی SOCKS5](#️-ساخت-پروکسی-socks5-اختصاصی-zeus-relay) • [❤️ حمایت](#-حمایت-و-دونیت) • [⚖️ لایسنس و کپی‌رایت](#license-copyright) • [Credits](#credits-section)
+[⚡️ ویژگی‌های کلیدی](#features) • [🚀 راهنمای دیپلوی سریع](#-راهنمای-دیپلوی-سریع) • [🔎 اسکنر آی‌پی تمیز](#-اسکنر-آی‌پی-تمیز) • [🛡️ پروکسی SOCKS5](#️-ساخت-پروکسی-socks5-اختصاصی-wolf-relay) • [❤️ حمایت](#-حمایت-و-دونیت) • [⚖️ لایسنس و کپی‌رایت](#license-copyright) • [Credits](#credits-section)
 </div>
 
 
@@ -265,11 +265,11 @@ powershell -ExecutionPolicy Bypass -Command "[Net.ServicePointManager]::Security
 
 <div align="center">
 
-<a href="https://www.star-history.com/?repos=panel-zeus%2FZ-E-U-S&type=date&legend=bottom-right">
+<a href="https://www.star-history.com/?repos=PompNetMohammadOfficial%2FZ-E-U-S&type=date&legend=bottom-right">
  <picture>
-   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=panel-zeus/Z-E-U-S&type=date&theme=dark&legend=bottom-right&sealed_token=r3Lb_3aKfu0utexFy3xJoisRGRSGS4OCoQg3ZS5TM1QCTppem2RU8sLiVsD6UQ38Ah92MwuZU_PjyQTFM5yY3rAw14WEjtonC70muFBH4RbXxBDGIy5iIw" />
-   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=panel-zeus/Z-E-U-S&type=date&legend=bottom-right&sealed_token=r3Lb_3aKfu0utexFy3xJoisRGRSGS4OCoQg3ZS5TM1QCTppem2RU8sLiVsD6UQ38Ah92MwuZU_PjyQTFM5yY3rAw14WEjtonC70muFBH4RbXxBDGIy5iIw" />
-   <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=panel-zeus/Z-E-U-S&type=date&legend=bottom-right&sealed_token=r3Lb_3aKfu0utexFy3xJoisRGRSGS4OCoQg3ZS5TM1QCTppem2RU8sLiVsD6UQ38Ah92MwuZU_PjyQTFM5yY3rAw14WEjtonC70muFBH4RbXxBDGIy5iIw" />
+   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=PompNetMohammadOfficial/Z-E-U-S&type=date&theme=dark&legend=bottom-right&sealed_token=r3Lb_3aKfu0utexFy3xJoisRGRSGS4OCoQg3ZS5TM1QCTppem2RU8sLiVsD6UQ38Ah92MwuZU_PjyQTFM5yY3rAw14WEjtonC70muFBH4RbXxBDGIy5iIw" />
+   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=PompNetMohammadOfficial/Z-E-U-S&type=date&legend=bottom-right&sealed_token=r3Lb_3aKfu0utexFy3xJoisRGRSGS4OCoQg3ZS5TM1QCTppem2RU8sLiVsD6UQ38Ah92MwuZU_PjyQTFM5yY3rAw14WEjtonC70muFBH4RbXxBDGIy5iIw" />
+   <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=PompNetMohammadOfficial/Z-E-U-S&type=date&legend=bottom-right&sealed_token=r3Lb_3aKfu0utexFy3xJoisRGRSGS4OCoQg3ZS5TM1QCTppem2RU8sLiVsD6UQ38Ah92MwuZU_PjyQTFM5yY3rAw14WEjtonC70muFBH4RbXxBDGIy5iIw" />
  </picture>
 </a>
 
