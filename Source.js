@@ -19324,6 +19324,3 @@ const flagContainer = document.getElementById('display-flag');
 </body>
 </html>`,
 };
-
-// Export the Durable Object class used by the ZEUS_XHTTP_DO binding.
-export { ZeusXhttpHub };
