@@ -5,6 +5,7 @@ on:
     branches:
       - wolf-zeus-integration
       - wolf-docs-cleanup
+      - wolf-deploy-safety
   pull_request:
     branches:
       - main
@@ -67,6 +68,12 @@ jobs:
           }
           if (readme.includes('# ⚡ ZEUS PANEL') || readmeFa.includes('# ⚡ پنل زئوس')) {
             throw new Error('Legacy panel title remains in documentation.');
+          }
+          const unsafeInstallerRefs = ['t.me/' + 'ZEUS_PANEL_BOT', 'send it directly in the bot chat', 'مستقیماً در چت ربات ارسال کنید'];
+          for (const value of unsafeInstallerRefs) {
+            if (readme.includes(value) || readmeFa.includes(value)) {
+              throw new Error('Unverified third-party installer guidance remains in documentation.');
+            }
           }
           const serverBranch = 'refs/heads/wolf-zeus-integration/';
           const mainFallback = 'refs/heads/main/';
