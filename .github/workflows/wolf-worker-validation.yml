@@ -1,0 +1,66 @@
+name: WOLF Worker validation
+
+on:
+  push:
+    branches:
+      - wolf-zeus-integration
+  pull_request:
+    branches:
+      - main
+    paths:
+      - Source.js
+      - .github/workflows/wolf-worker-validation.yml
+
+permissions:
+  contents: read
+
+jobs:
+  worker-source:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out source
+        uses: actions/checkout@v4
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Validate Worker JavaScript syntax
+        run: node --input-type=module --check < Source.js
+
+      - name: Verify WOLF branding and asset fallback
+        run: |
+          node --input-type=module <<'NODE'
+          import { readFileSync } from 'node:fs';
+          const source = readFileSync('Source.js', 'utf8');
+          const required = [
+            '<title>MASTER YOUSEF WOLF</title>',
+            'name: "MASTER YOUSEF WOLF"',
+            'short_name: "MASTER YOUSEF WOLF"',
+            'aria-label="MASTER YOUSEF WOLF"',
+            'Powered by MASTER YOUSEF WOLF',
+            '"MASTER YOUSEF WOLF |'
+          ];
+          const forbidden = [
+            'راهنمای نصب اپلیکیشن زئوس',
+            'Powered by Zeus Panel',
+            'Zeus-Deployer-Token',
+            '@ZEUS_PANEL_BOT',
+            '"ZEUS |',
+            'zeusBg',
+            'zeusGlow'
+          ];
+          for (const value of required) {
+            if (!source.includes(value)) throw new Error('Missing WOLF branding marker: ' + value);
+          }
+          for (const value of forbidden) {
+            if (source.includes(value)) throw new Error('Legacy visible branding remains: ' + value);
+          }
+          const serverBranch = 'refs/heads/wolf-zeus-integration/';
+          const mainFallback = 'refs/heads/main/';
+          if (!source.includes(serverBranch) || !source.includes(mainFallback)) {
+            throw new Error('Expected separate branch and main asset fallback paths.');
+          }
+          console.log('Branding and asset fallback checks passed.');
+          NODE
