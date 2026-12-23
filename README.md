@@ -5,33 +5,33 @@
 
 <div align="center">
  
-# ⚡ ZEUS PANEL
-[![Version](https://img.shields.io/badge/Version-v2.5.0-blue.svg?style=for-the-badge&logo=cloudflare)](https://github.com/panel-zeus/Z-E-U-S)
+# ⚡ MASTER YOUSEF WOLF
+[![Version](https://img.shields.io/badge/Version-v2.5.0-blue.svg?style=for-the-badge&logo=cloudflare)](https://github.com/PompNetMohammadOfficial/Z-E-U-S)
 [![Platform](https://img.shields.io/badge/Platform-Cloudflare%20Workers%20%26%20Pages-f38020.svg?style=for-the-badge&logo=cloudflare&logoColor=white)](https://workers.cloudflare.com/)
-[![License](https://img.shields.io/badge/License-Proprietary%20(Non--Commercial)-red.svg?style=for-the-badge)](https://github.com/panel-zeus/Z-E-U-S/blob/main/LICENSE)
+[![License](https://img.shields.io/badge/License-Proprietary%20(Non--Commercial)-red.svg?style=for-the-badge)](https://github.com/PompNetMohammadOfficial/Z-E-U-S/blob/main/LICENSE)
 [![Telegram](https://img.shields.io/badge/Community-PANEL__ZEUS-2CA5E0.svg?style=for-the-badge&logo=telegram)](https://t.me/PANEL_ZEUS)
 </div>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/panel-zeus/Z-E-U-S/refs/heads/main/photos/dark.png" width="100%" alt="Zeus Panel Main Dashboard">
+  <img src="https://raw.githubusercontent.com/PompNetMohammadOfficial/Z-E-U-S/refs/heads/main/photos/dark.png" width="100%" alt="MASTER YOUSEF WOLF Main Dashboard">
 </p>
 
 <table width="100%">
   <tr>
     <td width="20%" valign="middle" align="center">
-      <img src="https://raw.githubusercontent.com/panel-zeus/Z-E-U-S/refs/heads/main/photos/bot.png" width="100%" alt="Telegram Bot Menu">
+      <img src="https://raw.githubusercontent.com/PompNetMohammadOfficial/Z-E-U-S/refs/heads/main/photos/bot.png" width="100%" alt="Telegram Bot Menu">
     </td>
     <td width="20%" valign="middle" align="center">
-      <img src="https://raw.githubusercontent.com/panel-zeus/Z-E-U-S/refs/heads/main/photos/wapp/1.jpg" width="100%" alt="MiniApp Dashboard">
+      <img src="https://raw.githubusercontent.com/PompNetMohammadOfficial/Z-E-U-S/refs/heads/main/photos/wapp/1.jpg" width="100%" alt="MiniApp Dashboard">
     </td>
     <td width="20%" valign="middle" align="center">
-      <img src="https://raw.githubusercontent.com/panel-zeus/Z-E-U-S/refs/heads/main/photos/wapp/2.jpg" width="100%" alt="MiniApp Panels Manager">
+      <img src="https://raw.githubusercontent.com/PompNetMohammadOfficial/Z-E-U-S/refs/heads/main/photos/wapp/2.jpg" width="100%" alt="MiniApp Panels Manager">
     </td>
     <td width="20%" valign="middle" align="center">
-      <img src="https://raw.githubusercontent.com/panel-zeus/Z-E-U-S/refs/heads/main/photos/wapp/3.jpg" width="100%" alt="MiniApp Cloudflare Accounts">
+      <img src="https://raw.githubusercontent.com/PompNetMohammadOfficial/Z-E-U-S/refs/heads/main/photos/wapp/3.jpg" width="100%" alt="MiniApp Cloudflare Accounts">
     </td>
     <td width="20%" valign="middle" align="center">
-      <img src="https://raw.githubusercontent.com/panel-zeus/Z-E-U-S/refs/heads/main/photos/status.png" width="100%" alt="User Subscription Status Page">
+      <img src="https://raw.githubusercontent.com/PompNetMohammadOfficial/Z-E-U-S/refs/heads/main/photos/status.png" width="100%" alt="User Subscription Status Page">
     </td>
   </tr>
 </table>
@@ -43,24 +43,24 @@
 <table width="100%">
   <tr>
     <td width="33.3%" valign="middle" align="center">
-      <img src="https://raw.githubusercontent.com/panel-zeus/Z-E-U-S/refs/heads/main/photos/1.png" width="100%" alt="User Modal - Protocols & Quota">
+      <img src="https://raw.githubusercontent.com/PompNetMohammadOfficial/Z-E-U-S/refs/heads/main/photos/1.png" width="100%" alt="User Modal - Protocols & Quota">
     </td>
     <td width="33.3%" valign="middle" align="center">
-      <img src="https://raw.githubusercontent.com/panel-zeus/Z-E-U-S/refs/heads/main/photos/2.png" width="100%" alt="User Modal - Ports, Clean IPs & Fragment">
+      <img src="https://raw.githubusercontent.com/PompNetMohammadOfficial/Z-E-U-S/refs/heads/main/photos/2.png" width="100%" alt="User Modal - Ports, Clean IPs & Fragment">
     </td>
     <td width="33.3%" valign="middle" align="center">
-      <img src="https://raw.githubusercontent.com/panel-zeus/Z-E-U-S/refs/heads/main/photos/3.png" width="100%" alt="User Modal - Multi-Location VIP Proxies">
+      <img src="https://raw.githubusercontent.com/PompNetMohammadOfficial/Z-E-U-S/refs/heads/main/photos/3.png" width="100%" alt="User Modal - Multi-Location VIP Proxies">
     </td>
   </tr>
   <tr>
     <td width="33.3%" valign="middle" align="center">
-      <img src="https://raw.githubusercontent.com/panel-zeus/Z-E-U-S/refs/heads/main/photos/wapp/4.jpg" width="100%" alt="MiniApp - 1101 Account Repair">
+      <img src="https://raw.githubusercontent.com/PompNetMohammadOfficial/Z-E-U-S/refs/heads/main/photos/wapp/4.jpg" width="100%" alt="MiniApp - 1101 Account Repair">
     </td>
     <td width="33.3%" valign="middle" align="center">
-      <img src="https://raw.githubusercontent.com/panel-zeus/Z-E-U-S/refs/heads/main/photos/wapp/5.jpg" width="100%" alt="MiniApp - Panel Latency & Health Check">
+      <img src="https://raw.githubusercontent.com/PompNetMohammadOfficial/Z-E-U-S/refs/heads/main/photos/wapp/5.jpg" width="100%" alt="MiniApp - Panel Latency & Health Check">
     </td>
     <td width="33.3%" valign="middle" align="center">
-      <img src="https://raw.githubusercontent.com/panel-zeus/Z-E-U-S/refs/heads/main/photos/wapp/6.jpg" width="100%" alt="MiniApp - Client Downloads">
+      <img src="https://raw.githubusercontent.com/PompNetMohammadOfficial/Z-E-U-S/refs/heads/main/photos/wapp/6.jpg" width="100%" alt="MiniApp - Client Downloads">
     </td>
   </tr>
 </table>
@@ -106,7 +106,7 @@
 
 * 🎭 **Patterniha & Multi-`dialMode` Integration:** Full support for multi-select `dialMode` (`Decoy222`, `oob.0`, `oob.0,0`, `ttl.10`) with automatic Cloudflare IPv6 pairs for `oob`, smart IP–SNI pairing (`188.114.99.0` scoped cleanly to `chatgpt.com`), automatic Clean IP restoration when disabled, plus advanced JSON fragmentation (`fm`), Custom Cipher Suites (`cs`), and TLS Masking (`mask`) compatibility guards.
 
-* 📱 **ArasClient, PattN & Multi-Client Delivery:** Dynamic latest-release resolver for **ArasClient** (universal APK), **PattNG**, **PattN**, Hiddify, Karing, and FlClash, alongside unified config naming (`ZEUS | <Flag> | <User> | <Proto> | <Transport> | <Port>`) and plain-text/standard/compact subscription feeds (`?client=standard`, `?profile=compact`).
+* 📱 **ArasClient, PattN & Multi-Client Delivery:** Dynamic latest-release resolver for **ArasClient** (universal APK), **PattNG**, **PattN**, Hiddify, Karing, and FlClash, alongside unified config naming (`MASTER YOUSEF WOLF | <Flag> | <User> | <Proto> | <Transport> | <Port>`) and plain-text/standard/compact subscription feeds (`?client=standard`, `?profile=compact`).
 
 * 🕵️ **ClientHello Fingerprint Simulator:** Spoofs TLS browser signatures (Chrome, Safari, iOS, Android, Edge) to blend into regular web traffic.
 
@@ -170,7 +170,7 @@ First, log into your Cloudflare dashboard. Ensure you are using a verified email
 <br>
 
 <a href="https://t.me/ZEUS_PANEL_BOT" target="_blank">
-<img src="https://img.shields.io/badge/Zeus_Telegram_Bot-Start_Bot-0088cc?style=for-the-badge&logo=telegram&logoColor=white" alt="Zeus Telegram Bot" height="40">
+<img src="https://img.shields.io/badge/WOLF_Deployment_Assistant-Start_Bot-0088cc?style=for-the-badge&logo=telegram&logoColor=white" alt="deployment assistant" height="40">
 </a>
 
 </div>
@@ -179,7 +179,7 @@ First, log into your Cloudflare dashboard. Ensure you are using a verified email
 
 ## 🤖  Deploy via Telegram Bot 
 
-1. 🌐 Access the **[ZEUS Telegram Bot](https://t.me/ZEUS_PANEL_BOT)** and click `Start`.
+1. 🌐 Access the **[deployment assistant](https://t.me/ZEUS_PANEL_BOT)** and click `Start`.
 2. 👤 From the main menu, click on **"➕ Register Cloudflare Account"**.
 3. 🔗 Click the inline button **"🔑 Get Cloudflare Token"** to be redirected to your Cloudflare account.
 4. 🟦 Scroll to the bottom of the Cloudflare page, click the blue `Continue to summary` button, and then click `Create Token`.
@@ -194,14 +194,14 @@ First, log into your Cloudflare dashboard. Ensure you are using a verified email
 ---
 
 
-# 🛡️ Build Your Own SOCKS5 Proxy (Zeus Relay)
+# 🛡️ Build Your Own SOCKS5 Proxy (WOLF Relay)
 
 A dedicated bash script is provided to instantly deploy a private, secure SOCKS5 proxy on any Linux VPS (Ubuntu, Debian, CentOS, Rocky Linux). This is highly recommended for users who wish to create VIP residential proxies to route traffic through clean, dedicated IPs.
 
 To install, update, or remove the GOST SOCKS5 proxy, execute the following command on your Linux server with root privileges:
 
 ```bash
-bash <(curl -Ls https://raw.githubusercontent.com/panel-zeus/Z-E-U-S/main/zeus-relay.sh | sed 's/\r$//')
+bash <(curl -Ls https://raw.githubusercontent.com/PompNetMohammadOfficial/Z-E-U-S/main/zeus-relay.sh | sed 's/\r$//')
 ```
 
 The script features an interactive menu, automatic port configuration, random secure credential generation (username/password), and native IPv4/IPv6 integration.
@@ -210,14 +210,14 @@ The script features an interactive menu, automatic port configuration, random se
 
 # 🔎 Clean IP Scanner
 
-ZEUS Panel features a highly optimized, multi-threaded local IP scanner. You can quickly find the fastest and most stable clean Cloudflare IPs directly from your device using the methods below:
+MASTER YOUSEF WOLF features a highly optimized, multi-threaded local IP scanner. You can quickly find the fastest and most stable clean Cloudflare IPs directly from your device using the methods below:
 
 ### 📱 Mobile Users (Pydroid 3 - Android)
 1. Install **[Pydroid 3](https://play.google.com/store/apps/details?id=ru.iiec.pydroid3)** from the Google Play Store.
 2. Open the app, navigate to the **Terminal** from the side menu, and execute the following command:
 
 ```bash
-python -c "import urllib.request; req = urllib.request.Request('https://raw.githubusercontent.com/panel-zeus/Z-E-U-S/refs/heads/main/zeus-scanner.txt', headers={'User-Agent': 'Mozilla/5.0'}); exec(urllib.request.urlopen(req).read().decode('utf-8').split('---PYTH' + 'ON---')[1].split('---POWERSHELL---')[0].strip())"
+python -c "import urllib.request; req = urllib.request.Request('https://raw.githubusercontent.com/PompNetMohammadOfficial/Z-E-U-S/refs/heads/main/zeus-scanner.txt', headers={'User-Agent': 'Mozilla/5.0'}); exec(urllib.request.urlopen(req).read().decode('utf-8').split('---PYTH' + 'ON---')[1].split('---POWERSHELL---')[0].strip())"
 
 ```
 
@@ -228,7 +228,7 @@ python -c "import urllib.request; req = urllib.request.Request('https://raw.gith
 Open **Command Prompt (CMD)** in Windows, paste the following command, and hit Enter. The high-speed scanner interface will automatically compile and launch:
 
 ```cmd
-powershell -ExecutionPolicy Bypass -Command "[Net.ServicePointManager]::SecurityProtocol = [Net.SecurityProtocolType]::Tls12 -bor [Net.SecurityProtocolType]::Tls13; $wc = New-Object System.Net.WebClient; $wc.Encoding = [System.Text.Encoding]::UTF8; $text = ($wc.DownloadString('https://raw.githubusercontent.com/panel-zeus/Z-E-U-S/refs/heads/main/zeus-scanner.txt') -split '---POWERSHELL---')[1].Trim(); [IO.File]::WriteAllText('zeus-scanner.ps1', $text, [System.Text.Encoding]::UTF8); .\zeus-scanner.ps1"
+powershell -ExecutionPolicy Bypass -Command "[Net.ServicePointManager]::SecurityProtocol = [Net.SecurityProtocolType]::Tls12 -bor [Net.SecurityProtocolType]::Tls13; $wc = New-Object System.Net.WebClient; $wc.Encoding = [System.Text.Encoding]::UTF8; $text = ($wc.DownloadString('https://raw.githubusercontent.com/PompNetMohammadOfficial/Z-E-U-S/refs/heads/main/zeus-scanner.txt') -split '---POWERSHELL---')[1].Trim(); [IO.File]::WriteAllText('zeus-scanner.ps1', $text, [System.Text.Encoding]::UTF8); .\zeus-scanner.ps1"
 
 ```
 
@@ -259,7 +259,7 @@ powershell -ExecutionPolicy Bypass -Command "[Net.ServicePointManager]::Security
 
 ## <a id="license-copyright"></a>⚖️ License & Copyright
 
-**Copyright (c) 2026 ZEUS PANEL Contributors. All Rights Reserved.**
+**Copyright (c) 2026 MASTER YOUSEF WOLF Contributors. All Rights Reserved.**
 
 This software is provided for **personal, non-commercial use only**. By downloading or using this software, you agree to the following strict conditions:
 
@@ -275,4 +275,4 @@ The source code is published solely for transparency and personal deployment. Fo
 This panel was originally conceptualized and authored by Arad and Morgan. The current version represents an extended, highly optimized, and heavily refactored iteration of that core logic.
 
 * **Original Authors:** The baseline concept and initial framework belong to [AG-Morgan](https://github.com/AG-Morgan) and [aradava](https://github.com/aradava).
-* **Current Maintainer:** The system upgrades, advanced network capabilities, UI redesign, and automated deployment infrastructure have been developed and maintained by [PANEL_ZEUS](https://t.me/PANEL_ZEUS).
+* **Current Maintainer:** The system upgrades, advanced network capabilities, UI redesign, and automated deployment infrastructure have been developed and maintained by POMP NET development team.
