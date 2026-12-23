@@ -1743,8 +1743,13 @@ export default {
 					: env.ZEUS_XHTTP_DO.get(env.ZEUS_XHTTP_DO.idFromName(doKey));
 				return await handleZeusPagesXhttpHub(request, env, ctx, httpMatch, stub);
 			}
-			try { await DbService.ensureSchema(env.DB); } catch (e) { }
+			await DbService.ensureSchema(env.DB);
 			trackRequest(env, ctx);
+			if (url.pathname === "/health" || url.pathname === "/healthz") {
+				const healthRow = await env.DB.prepare("SELECT 1 AS ok").first();
+				if (!healthRow || Number(healthRow.ok) !== 1) throw new Error("ZEUS D1 health check failed");
+				return Response.json({ ok: true, status: "ok", database: "ok" }, { headers: { "Cache-Control": "no-store" } });
+			}
 			if (schemaEnsured) { ctx.waitUntil(checkAutoResets(env, ctx)); }
 			if (httpMatch) {
 				if (env.HTTP_TRANSPORTS === false || env.HTTP_TRANSPORTS === "false") {
