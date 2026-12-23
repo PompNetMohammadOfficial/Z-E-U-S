@@ -9,7 +9,7 @@
 [![Version](https://img.shields.io/badge/Version-v2.5.0-blue.svg?style=for-the-badge&logo=cloudflare)](https://github.com/PompNetMohammadOfficial/Z-E-U-S)
 [![Platform](https://img.shields.io/badge/Platform-Cloudflare%20Workers%20%26%20Pages-f38020.svg?style=for-the-badge&logo=cloudflare&logoColor=white)](https://workers.cloudflare.com/)
 [![License](https://img.shields.io/badge/License-Proprietary%20(Non--Commercial)-red.svg?style=for-the-badge)](https://github.com/PompNetMohammadOfficial/Z-E-U-S/blob/main/LICENSE)
-[![Telegram](https://img.shields.io/badge/Community-PANEL__ZEUS-2CA5E0.svg?style=for-the-badge&logo=telegram)](https://t.me/PANEL_ZEUS)
+ [![Telegram](https://img.shields.io/badge/Community-POMP_NET-2CA5E0.svg?style=for-the-badge&logo=telegram)](https://t.me/pompnet)
 </div>
 
 <p align="center">
@@ -146,9 +146,9 @@
 * 🔗 **Self-Service Portals:** Automatic generation of Base64 & plain-text subscriptions (Hiddify-compatible), Clash/Mihomo YAML configs (`ws-opts`, `xhttp-opts`, `grpc-opts`), QR codes, and user status pages with `Subscription-Userinfo` headers.
 
 ### 🤖 Deployment & Automation
-* 🚀 **One-Click Telegram Bot Deployment:** Complete zero-coding setup of Workers, subdomains, and D1 database via `@ZEUS_PANEL_BOT`.
+* 🚀 **External Telegram Installer:** The existing installer is a third-party legacy service; it is not part of the WOLF-branded panel UI and has not been rebranded.
 
-* 🛡️ **Zeus Relay (GOST SOCKS5):** Dedicated one-line bash script to deploy a private, authenticated SOCKS5 proxy on any Linux VPS (IPv4/IPv6).
+* 🛡️ **WOLF Relay (GOST SOCKS5):** Dedicated one-line bash script to deploy a private, authenticated SOCKS5 proxy on any Linux VPS (IPv4/IPv6).
 
 * ☁️ **Workers & Pages Optimized:** Architected strictly within Cloudflare serverless limits using D1 connection pooling and queue batching.
 
@@ -170,16 +170,16 @@ First, log into your Cloudflare dashboard. Ensure you are using a verified email
 <br>
 
 <a href="https://t.me/ZEUS_PANEL_BOT" target="_blank">
-<img src="https://img.shields.io/badge/WOLF_Deployment_Assistant-Start_Bot-0088cc?style=for-the-badge&logo=telegram&logoColor=white" alt="deployment assistant" height="40">
+<img src="https://img.shields.io/badge/Legacy_External_Installer-Start_Bot-0088cc?style=for-the-badge&logo=telegram&logoColor=white" alt="Legacy external installer" height="40">
 </a>
 
 </div>
 
 <br>
 
-## 🤖  Deploy via Telegram Bot 
+## 🤖 Deploy using the existing external installer
 
-1. 🌐 Access the **[deployment assistant](https://t.me/ZEUS_PANEL_BOT)** and click `Start`.
+1. 🌐 Access the **[existing external installer](https://t.me/ZEUS_PANEL_BOT)** and click `Start`.
 2. 👤 From the main menu, click on **"➕ Register Cloudflare Account"**.
 3. 🔗 Click the inline button **"🔑 Get Cloudflare Token"** to be redirected to your Cloudflare account.
 4. 🟦 Scroll to the bottom of the Cloudflare page, click the blue `Continue to summary` button, and then click `Create Token`.
