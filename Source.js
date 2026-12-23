@@ -4047,16 +4047,16 @@ const SubscriptionService = {
 								const tlsParams = isTlsPort ? ("&insecure=0&fp=" + fp + "&allowInsecure=0&sni=" + host) : "";
 								const dmSuffix = (activeDialList.length > 1 && dialItem) ? ` | ${itemDom || dialItem}` : "";
 								if (enableVless) {
-									const remark = "ZEUS | " + proxy.flagEmoji + " | " + user.username + " | VLESS | WS | " + portStr + echSuffix + dmSuffix;
+									const remark = "MASTER YOUSEF WOLF | " + proxy.flagEmoji + " | " + user.username + " | VLESS | WS | " + portStr + echSuffix + dmSuffix;
 									nodeLinks.push("vl" + "e" + "ss://" + user.uuid + "@" + safeIp + ":" + portStr + "?path=" + proxy.currentDynPath + "&security=" + tlsVal + "&encryption=none&host=" + host + "&type=ws" + tlsParams + userFrag + "#" + encodeURIComponent(remark));
 								}
 								if (enableTrojan) {
-									const trojanRemark = "ZEUS | " + proxy.flagEmoji + " | " + user.username + " | Trojan | WS | " + portStr + echSuffix + dmSuffix;
+									const trojanRemark = "MASTER YOUSEF WOLF | " + proxy.flagEmoji + " | " + user.username + " | Trojan | WS | " + portStr + echSuffix + dmSuffix;
 									nodeLinks.push("trojan://" + user.uuid + "@" + safeIp + ":" + portStr + "?path=" + proxy.currentDynPath + "&security=" + tlsVal + "&host=" + host + "&type=ws" + tlsParams + userFrag + "#" + encodeURIComponent(trojanRemark));
 								}
 							});
 							if (enableSS && ssSupported) {
-								const ssRemark = "ZEUS | " + proxy.flagEmoji + " | " + user.username + " | SS | WS | " + portStr + echSuffix;
+								const ssRemark = "MASTER YOUSEF WOLF | " + proxy.flagEmoji + " | " + user.username + " | SS | WS | " + portStr + echSuffix;
 								const methodPass = btoa("aes-256-gcm:" + user.uuid);
 								let pluginOpts = "v2ray-plugin;mode=websocket;mux=0;host=" + host + ";path=" + decodeURIComponent(proxy.currentDynPath) + (isTlsPort ? ";tls" : "");
 								let pluginStr = encodeURIComponent(pluginOpts);
@@ -4121,7 +4121,7 @@ const SubscriptionService = {
 									const transportParams = pair.transport === "xhttp"
 										? ("path=" + encodeURIComponent(httpPath) + "&mode=packet-up")
 										: ("serviceName=" + encodeURIComponent(serviceName) + "&authority=" + encodeURIComponent(host) + "&mode=gun");
-									const remark = "ZEUS | " + proxy.flagEmoji + " | " + user.username + " | " + pair.label + " | 443" + echSuffix + dmSuffix;
+									const remark = "MASTER YOUSEF WOLF | " + proxy.flagEmoji + " | " + user.username + " | " + pair.label + " | 443" + echSuffix + dmSuffix;
 									nodeLinks.push(scheme + "://" + user.uuid + "@" + safeIp + ":443?" + transportParams + "&security=tls" + encPart + "&host=" + host + "&type=" + pair.transport + "&alpn=h2&insecure=0&fp=" + fp + "&allowInsecure=0&sni=" + host + userFrag + "#" + encodeURIComponent(remark));
 								});
 							});
@@ -4292,7 +4292,7 @@ const SubscriptionService = {
 				ports.forEach((portStr) => {
 					resolvedProxies.forEach((proxy) => {
 						const isTlsPort = TLS_PORTS.has(portStr);
-						let baseName = "ZEUS | " + proxy.flagEmoji + " | " + user.username;
+						let baseName = "MASTER YOUSEF WOLF | " + proxy.flagEmoji + " | " + user.username;
 						if (enableVless) {
 							nameCounter[baseName] = (nameCounter[baseName] || 0) + 1;
 							let uniqueName = baseName + " | VLESS | WS | " + portStr + " " + nameCounter[baseName];
@@ -4379,7 +4379,7 @@ const SubscriptionService = {
 						if (!pMatch) return;
 						const basePath = "/stream/PANEL_ZEUS/" + pMatch[1];
 						const locPart = pMatch[2] || "";
-						const baseName = "ZEUS | " + proxy.flagEmoji + " | " + user.username;
+						const baseName = "MASTER YOUSEF WOLF | " + proxy.flagEmoji + " | " + user.username;
 						httpPairs.forEach((pair) => {
 							const httpPath = basePath + "/" + pair.transport + locPart;
 							const serviceName = httpPath.slice(1);
@@ -8555,16 +8555,16 @@ links.push('vle' + 'ss://' + (user.uuid || '') + '@0.0.0.0:1?encryption=none&sec
 									const tlsParams = isTlsPort ? ("&insecure=0&fp=" + fp + "&allowInsecure=0&sni=" + host) : "";
 									const dmSuffix = (activeDialList.length > 1 && dialItem) ? (" | " + (itemDom || dialItem)) : "";
 									if (enableVless) {
-										const remark = "ZEUS | " + proxy.flagEmoji + " | " + user.username + " | VLESS | WS | " + portStr + echSuffix + dmSuffix;
+										const remark = "MASTER YOUSEF WOLF | " + proxy.flagEmoji + " | " + user.username + " | VLESS | WS | " + portStr + echSuffix + dmSuffix;
 										nodeLinks.push('vle' + 'ss://' + (user.uuid || '') + '@' + safeIp + ':' + portStr + '?path=' + proxy.currentDynPath + '&security=' + tlsVal + '&encryption=none&host=' + host + '&type=ws' + tlsParams + userFrag + '#' + encodeURIComponent(remark));
 									}
 									if (enableTrojan) {
-										const trojanRemark = "ZEUS | " + proxy.flagEmoji + " | " + user.username + " | Trojan | WS | " + portStr + echSuffix + dmSuffix;
+										const trojanRemark = "MASTER YOUSEF WOLF | " + proxy.flagEmoji + " | " + user.username + " | Trojan | WS | " + portStr + echSuffix + dmSuffix;
 										nodeLinks.push('trojan://' + (user.uuid || '') + '@' + safeIp + ':' + portStr + '?path=' + proxy.currentDynPath + '&security=' + tlsVal + '&host=' + host + '&type=ws' + tlsParams + userFrag + '#' + encodeURIComponent(trojanRemark));
 									}
 								});
 								if (enableSS && ssSupportedClient) {
-									const ssRemark = "ZEUS | " + proxy.flagEmoji + " | " + user.username + " | SS | WS | " + portStr + echSuffix;
+									const ssRemark = "MASTER YOUSEF WOLF | " + proxy.flagEmoji + " | " + user.username + " | SS | WS | " + portStr + echSuffix;
 									const methodPass = btoa("aes-256-gcm:" + (user.uuid || ''));
 									let pluginOpts = "v2ray-plugin;mode=websocket;mux=0;host=" + host + ";path=" + decodeURIComponent(proxy.currentDynPath) + (isTlsPort ? ";tls" : "");
 									let pluginStr = encodeURIComponent(pluginOpts);
@@ -8629,7 +8629,7 @@ links.push('vle' + 'ss://' + (user.uuid || '') + '@0.0.0.0:1?encryption=none&sec
 										const transportParams = pair.transport === 'xhttp'
 											? ('path=' + encodeURIComponent(httpPath) + '&mode=packet-up')
 											: ('serviceName=' + encodeURIComponent(serviceName) + '&authority=' + encodeURIComponent(host) + '&mode=gun');
-										const remark = "ZEUS | " + proxy.flagEmoji + " | " + user.username + " | " + pair.label + " | 443" + echSuffix + dmSuffix;
+										const remark = "MASTER YOUSEF WOLF | " + proxy.flagEmoji + " | " + user.username + " | " + pair.label + " | 443" + echSuffix + dmSuffix;
 										nodeLinks.push(scheme + '://' + (user.uuid || '') + '@' + safeIp + ':443?' + transportParams + '&security=tls' + encPart + '&host=' + host + '&type=' + pair.transport + '&alpn=h2&insecure=0&fp=' + fp + '&allowInsecure=0&sni=' + host + userFrag + '#' + encodeURIComponent(remark));
 									});
 								});
