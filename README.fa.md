@@ -11,7 +11,7 @@
 [![Version](https://img.shields.io/badge/Version-v2.5.0-blue.svg?style=for-the-badge&logo=cloudflare)](https://github.com/PompNetMohammadOfficial/Z-E-U-S)
 [![Platform](https://img.shields.io/badge/Platform-Cloudflare%20Workers%20%26%20Pages-f38020.svg?style=for-the-badge&logo=cloudflare&logoColor=white)](https://workers.cloudflare.com/)
 [![License](https://img.shields.io/badge/License-Proprietary%20(Non--Commercial)-red.svg?style=for-the-badge)](https://github.com/PompNetMohammadOfficial/Z-E-U-S/blob/main/LICENSE)
-[![Telegram](https://img.shields.io/badge/Community-PANEL__ZEUS-2CA5E0.svg?style=for-the-badge&logo=telegram)](https://t.me/PANEL_ZEUS)
+ [![Telegram](https://img.shields.io/badge/Community-POMP_NET-2CA5E0.svg?style=for-the-badge&logo=telegram)](https://t.me/pompnet)
 </div>
 
 <p align="center">
@@ -21,7 +21,7 @@
 <table width="100%">
   <tr>
     <td width="20%" valign="middle" align="center">
-      <img src="https://raw.githubusercontent.com/PompNetMohammadOfficial/Z-E-U-S/refs/heads/main/photos/bot.png" width="100%" alt="منوی دستیار نصب فعلی">
+      <img src="https://raw.githubusercontent.com/PompNetMohammadOfficial/Z-E-U-S/refs/heads/main/photos/bot.png" width="100%" alt="منوی نصب‌کننده خارجی موجود">
     </td>
     <td width="20%" valign="middle" align="center">
       <img src="https://raw.githubusercontent.com/PompNetMohammadOfficial/Z-E-U-S/refs/heads/main/photos/wapp/1.jpg" width="100%" alt="داشبورد مینی‌اپ MASTER YOUSEF WOLF">
@@ -148,7 +148,7 @@
 * 🔗 **پورتال‌های سلف‌سرویس:** ساخت خودکار لینک‌های ساب Base64 و متنی (سازگار با Hiddify)، فایل‌های YAML کلش/میهومو (`ws-opts`، `xhttp-opts`، `grpc-opts`)، QR Code و هدر `Subscription-Userinfo`.
 
 ### 🤖 استقرار و اتوماسیون
-* 🚀 **دیپلوی آسان با ربات تلگرام:** راه‌اندازی کامل دیتابیس D1 و پنل بدون نیاز به کدنویسی با ربات `@ZEUS_PANEL_BOT`.
+* 🚀 **نصب‌کننده تلگرام خارجی:** نصب خودکار فعلی به یک ربات قدیمی و خارج از پروژه وابسته است؛ این ربات بخشی از رابط MASTER YOUSEF WOLF نیست و بازبرند نشده است.
 
 * 🛡️ **رله اختصاصی WOLF (GOST):** اسکریپت شل یک‌خطی برای ساخت سریع پروکسی SOCKS5 اختصاصی روی سرورهای لینوکس (IPv4/IPv6).
 
@@ -172,7 +172,7 @@
 <br>
 
 <a href="https://t.me/ZEUS_PANEL_BOT" target="_blank">
-<img src="https://img.shields.io/badge/Zeus_Telegram_Bot-Start_Bot-0088cc?style=for-the-badge&logo=telegram&logoColor=white" alt="Zeus Telegram Bot" height="40">
+<img src="https://img.shields.io/badge/Legacy_External_Installer-Start_Bot-0088cc?style=for-the-badge&logo=telegram&logoColor=white" alt="Legacy external installer" height="40">
 </a>
 
 </div>
@@ -181,7 +181,7 @@
 
 ## 🤖 دیپلوی از طریق ربات تلگرام
 
-1. 🌐 وارد **[دستیار نصب فعلی](https://t.me/ZEUS_PANEL_BOT)** شوید و روی `Start` کلیک کنید.
+1. 🌐 وارد **[نصب‌کننده خارجی موجود](https://t.me/ZEUS_PANEL_BOT)** شوید و روی `Start` کلیک کنید.
 2. 👤 از منوی اصلی روی **"➕ Register Cloudflare Account"** کلیک کنید.
 3. 🔗 روی دکمه اینلاین **"🔑 Get Cloudflare Token"** کلیک کنید تا به اکانت کلودفلر خود هدایت شوید.
 4. 🟦 به پایین صفحه کلودفلر اسکرول کنید، روی دکمه آبی `Continue to summary` کلیک کنید و سپس `Create Token` را بزنید.
@@ -279,7 +279,7 @@ powershell -ExecutionPolicy Bypass -Command "[Net.ServicePointManager]::Security
 
 ## <a id="license-copyright"></a>⚖️ لایسنس و کپی‌رایت
 
-**حق چاپ (c) ۲۰۲۶ مشارکت‌کنندگان MASTER YOUSEF WOLF. تمامی حقوق محفوظ است.**
+**حق نشر و مجوز:** برای شرایط و حقوق اصلی به فایل [LICENSE](LICENSE) مراجعه کنید.
 
 این نرم‌افزار فقط برای **استفاده شخصی و غیرتجاری** ارائه شده است. با دانلود یا استفاده از این نرم‌افزار، با شرایط سخت‌گیرانه زیر موافقت می‌کنید:
 
