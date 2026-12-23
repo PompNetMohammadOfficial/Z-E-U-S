@@ -146,7 +146,7 @@
 * 🔗 **Self-Service Portals:** Automatic generation of Base64 & plain-text subscriptions (Hiddify-compatible), Clash/Mihomo YAML configs (`ws-opts`, `xhttp-opts`, `grpc-opts`), QR codes, and user status pages with `Subscription-Userinfo` headers.
 
 ### 🤖 Deployment & Automation
-* 🚀 **External Telegram Installer:** The existing installer is a third-party legacy service; it is not part of the WOLF-branded panel UI and has not been rebranded.
+* 🚀 **Deployment status:** A verified one-click installer is not currently included in this repository.
 
 * 🛡️ **WOLF Relay (GOST SOCKS5):** Dedicated one-line bash script to deploy a private, authenticated SOCKS5 proxy on any Linux VPS (IPv4/IPv6).
 
@@ -155,44 +155,15 @@
 
 ---
 
-# 🚀 Quick Deployment Guide
+# 🚀 Deployment Status
 
-<div align="center">
+<badge>Deployment not yet verified</badge>
 
-<a href="https://dash.cloudflare.com/" target="_blank">
-<img src="https://img.shields.io/badge/Cloudflare_Dashboard-Login-f38020?style=for-the-badge&logo=cloudflare&logoColor=white" alt="Cloudflare Dashboard" height="40">
-</a>
+This repository does not currently contain a verified one-click deployment workflow. Do not send Cloudflare API tokens to third-party Telegram bots or external installers.
 
-<div align="center">
-First, log into your Cloudflare dashboard. Ensure you are using a verified email address, then proceed with the deployment method below.
-</div>
-
-<br>
-
-<a href="https://t.me/ZEUS_PANEL_BOT" target="_blank">
-<img src="https://img.shields.io/badge/Legacy_External_Installer-Start_Bot-0088cc?style=for-the-badge&logo=telegram&logoColor=white" alt="Legacy external installer" height="40">
-</a>
-
-</div>
-
-<br>
-
-## 🤖 Deploy using the existing external installer
-
-1. 🌐 Access the **[existing external installer](https://t.me/ZEUS_PANEL_BOT)** and click `Start`.
-2. 👤 From the main menu, click on **"➕ Register Cloudflare Account"**.
-3. 🔗 Click the inline button **"🔑 Get Cloudflare Token"** to be redirected to your Cloudflare account.
-4. 🟦 Scroll to the bottom of the Cloudflare page, click the blue `Continue to summary` button, and then click `Create Token`.
-5. 🔑 Copy the generated token and **send it directly in the bot chat**.
-6. ⚡️ Once the token is verified, return to the main menu, click **"🚀 Build New Panel"**, and select your account. Your D1 database and panel will be automatically deployed.
+A deployment guide will be published only after the Worker configuration, required bindings, Durable Objects, and D1 schema have been validated together. Until then, this source should not be treated as a ready-to-deploy release.
 
 ---
-
-> [!CAUTION]
-> **CRITICAL SECURITY NOTE:** Ensure you securely save the initial administrative password you set during your first login to the panel. Do not lose it!
-
----
-
 
 # 🛡️ Build Your Own SOCKS5 Proxy (WOLF Relay)
 
