@@ -3703,8 +3703,8 @@ const DbService = {
 		if (schemaEnsured && _SYSTEM_HALT.length > 0) return;
 		if (schemaPromise) { await schemaPromise; return; }
 		schemaPromise = (async () => {
-			try { await db.prepare(`CREATE TABLE IF NOT EXISTS users (id INTEGER PRIMARY KEY AUTOINCREMENT, username TEXT UNIQUE, uuid TEXT, limit_gb REAL, expiry_days INTEGER, ips TEXT, connection_type TEXT, tls TEXT, port INTEGER, used_gb REAL DEFAULT 0, is_active INTEGER DEFAULT 1, last_active INTEGER, created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP)`).run(); } catch (e) { }
-			try { await db.prepare("CREATE TABLE IF NOT EXISTS settings (key TEXT PRIMARY KEY, value TEXT)").run(); } catch (e) { }
+			await db.prepare(`CREATE TABLE IF NOT EXISTS users (id INTEGER PRIMARY KEY AUTOINCREMENT, username TEXT UNIQUE, uuid TEXT, limit_gb REAL, expiry_days INTEGER, ips TEXT, connection_type TEXT, tls TEXT, port INTEGER, used_gb REAL DEFAULT 0, is_active INTEGER DEFAULT 1, last_active INTEGER, created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP)`).run();
+			await db.prepare("CREATE TABLE IF NOT EXISTS settings (key TEXT PRIMARY KEY, value TEXT)").run();
 			try {
 				const { results } = await db.prepare("PRAGMA table_info(users)").all();
 				const existingCols = new Set((results || []).map((r) => r.name));
@@ -3770,8 +3770,13 @@ const DbService = {
 				}
 			} catch (e) { }
 		})();
-		await schemaPromise;
-		schemaEnsured = true;
+		try {
+			await schemaPromise;
+			schemaEnsured = true;
+		} catch (error) {
+			schemaPromise = null;
+			throw error;
+		}
 	},
 	async getPanelPassword(db, forceRefresh = false) {
 		if (!forceRefresh && cachedPanelPassword !== null) { return cachedPanelPassword; }
