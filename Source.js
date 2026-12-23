@@ -3719,7 +3719,10 @@ const DbService = {
 					for (const stmt of stmts) {
 						try {
 							await stmt.run();
-						} catch (colErr) { }
+						} catch (colErr) {
+							const { results: refreshedCols } = await db.prepare("PRAGMA table_info(users)").all();
+							if (!(refreshedCols || []).some((r) => r.name === col.name)) throw colErr;
+						}
 					}
 				}
 			} catch (e) { }
@@ -3730,7 +3733,7 @@ const DbService = {
 				"CREATE INDEX IF NOT EXISTS zeus_users_trojan_hash ON users(trojan_hash)",
 				"CREATE INDEX IF NOT EXISTS zeus_users_uuid_suffix ON users(substr(uuid, -12) COLLATE NOCASE)",
 			]) {
-				try { await db.prepare(sql).run(); } catch (e) { }
+				try { await db.prepare(sql).run(); } catch (e) { throw e; }
 			}
 			try {
 				const legacyBackfill = await db.prepare("SELECT value FROM settings WHERE key = 'zeus_legacy_user_backfill_v1'").first();
@@ -3741,7 +3744,7 @@ const DbService = {
 						db.prepare("INSERT OR IGNORE INTO settings (key, value) VALUES ('zeus_legacy_user_backfill_v1', '1')"),
 					]);
 				}
-			} catch (e) { }
+			} catch (e) { throw e; }
 			try {
 				const migFlag = await db.prepare("SELECT value FROM settings WHERE key = 'dialmode_v2_migrated'").first();
 				if (!migFlag || migFlag.value !== "1") {
@@ -3761,14 +3764,14 @@ const DbService = {
 								.bind(normalizedDial, migratedIps, allTlsPortsStr, u.id)
 								.run();
 						} catch (rowErr) {
-							allMigratedOk = false;
+							throw new Error(`ZEUS dial-mode migration failed for user ${u.id}: ${rowErr.message}`);
 						}
 					}
 					if (allMigratedOk) {
 						await db.prepare("INSERT OR REPLACE INTO settings (key, value) VALUES ('dialmode_v2_migrated', '1')").run();
 					}
 				}
-			} catch (e) { }
+			} catch (e) { throw e; }
 		})();
 		try {
 			await schemaPromise;
