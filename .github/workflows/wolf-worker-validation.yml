@@ -36,6 +36,23 @@ jobs:
       - name: Validate Worker JavaScript syntax
         run: node --input-type=module --check < Source.js
 
+      - name: Verify Durable Object export and required D1 binding guard
+        run: |
+          node --input-type=module <<'NODE'
+          import { readFileSync } from 'node:fs';
+          const source = readFileSync('Source.js', 'utf8');
+          if (!/class\\s+ZeusXhttpHub\\s+extends\\s+DurableObject/.test(source)) {
+            throw new Error('ZeusXhttpHub Durable Object class is missing.');
+          }
+          if (!/export\\s*\\{[^}]*\\bZeusXhttpHub\\b[^}]*\\}/.test(source)) {
+            throw new Error('ZeusXhttpHub is not exported for the ZEUS_XHTTP_DO binding.');
+          }
+          if (!source.includes('env.DB')) {
+            throw new Error('The required D1 binding guard is missing.');
+          }
+          console.log('Durable Object export and D1 guard checks passed.');
+          NODE
+
       - name: Verify WOLF branding, documentation, and asset fallback
         run: |
           node --input-type=module <<'NODE'
