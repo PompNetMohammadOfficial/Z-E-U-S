@@ -15478,7 +15478,7 @@ async function executeRocketCreate() {
 				setTimeout(() => xhttpBanner.classList.remove('ring-2', 'ring-red-500/80'), 1400);
 			}
 			if (typeof showToast === 'function') {
-				showToast('🔒 بستر XHTTP روی این پنل Pages هنوز به Durable Object (ZEUS_XHTTP_DO) متصل نیست؛ روی دکمه «فعال‌سازی XHTTP روی Pages» بزنید یا از ربات آپدیت کنید.', 'error');
+				showToast('🔒 بستر XHTTP روی این پنل Pages هنوز به سرویس داخلی XHTTP متصل نیست؛ روی دکمه «فعال‌سازی XHTTP روی Pages» بزنید یا پنل را به‌روزرسانی کنید.', 'error');
 			}
 			return false;
 		};
