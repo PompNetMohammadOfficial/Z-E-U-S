@@ -3,10 +3,12 @@ name: MASTER YOUSEF WOLF validation
 on:
   push:
     branches:
+      - main
       - wolf-zeus-integration
       - wolf-docs-cleanup
       - wolf-deploy-safety
       - wolf-runtime-safety
+  workflow_dispatch:
   pull_request:
     branches:
       - main
