@@ -7,33 +7,33 @@
 
 <div align="center">
  
-# ⚡ پنل زئوس
-[![Version](https://img.shields.io/badge/Version-v2.5.0-blue.svg?style=for-the-badge&logo=cloudflare)](https://github.com/panel-zeus/Z-E-U-S)
+# ⚡ MASTER YOUSEF WOLF
+[![Version](https://img.shields.io/badge/Version-v2.5.0-blue.svg?style=for-the-badge&logo=cloudflare)](https://github.com/PompNetMohammadOfficial/Z-E-U-S)
 [![Platform](https://img.shields.io/badge/Platform-Cloudflare%20Workers%20%26%20Pages-f38020.svg?style=for-the-badge&logo=cloudflare&logoColor=white)](https://workers.cloudflare.com/)
-[![License](https://img.shields.io/badge/License-Proprietary%20(Non--Commercial)-red.svg?style=for-the-badge)](https://github.com/panel-zeus/Z-E-U-S/blob/main/LICENSE)
-[![Telegram](https://img.shields.io/badge/Community-PANEL__ZEUS-2CA5E0.svg?style=for-the-badge&logo=telegram)](https://t.me/PANEL_ZEUS)
+[![License](https://img.shields.io/badge/License-Proprietary%20(Non--Commercial)-red.svg?style=for-the-badge)](https://github.com/PompNetMohammadOfficial/Z-E-U-S/blob/main/LICENSE)
+ [![Telegram](https://img.shields.io/badge/Community-POMP_NET-2CA5E0.svg?style=for-the-badge&logo=telegram)](https://t.me/pompnet)
 </div>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/panel-zeus/Z-E-U-S/refs/heads/main/photos/dark.png" width="100%" alt="داشبورد اصلی پنل زئوس">
+  <img src="https://raw.githubusercontent.com/PompNetMohammadOfficial/Z-E-U-S/refs/heads/main/photos/dark.png" width="100%" alt="داشبورد اصلی MASTER YOUSEF WOLF">
 </p>
 
 <table width="100%">
   <tr>
     <td width="20%" valign="middle" align="center">
-      <img src="https://raw.githubusercontent.com/panel-zeus/Z-E-U-S/refs/heads/main/photos/bot.png" width="100%" alt="منوی ربات تلگرام زئوس">
+      <img src="https://raw.githubusercontent.com/PompNetMohammadOfficial/Z-E-U-S/refs/heads/main/photos/bot.png" width="100%" alt="منوی نصب‌کننده خارجی موجود">
     </td>
     <td width="20%" valign="middle" align="center">
-      <img src="https://raw.githubusercontent.com/panel-zeus/Z-E-U-S/refs/heads/main/photos/wapp/1.jpg" width="100%" alt="داشبورد مینی‌اپ زئوس">
+      <img src="https://raw.githubusercontent.com/PompNetMohammadOfficial/Z-E-U-S/refs/heads/main/photos/wapp/1.jpg" width="100%" alt="داشبورد مینی‌اپ MASTER YOUSEF WOLF">
     </td>
     <td width="20%" valign="middle" align="center">
-      <img src="https://raw.githubusercontent.com/panel-zeus/Z-E-U-S/refs/heads/main/photos/wapp/2.jpg" width="100%" alt="مدیریت پنل‌ها در مینی‌اپ">
+      <img src="https://raw.githubusercontent.com/PompNetMohammadOfficial/Z-E-U-S/refs/heads/main/photos/wapp/2.jpg" width="100%" alt="مدیریت پنل‌ها در مینی‌اپ">
     </td>
     <td width="20%" valign="middle" align="center">
-      <img src="https://raw.githubusercontent.com/panel-zeus/Z-E-U-S/refs/heads/main/photos/wapp/3.jpg" width="100%" alt="مدیریت اکانت‌های کلودفلر در مینی‌اپ">
+      <img src="https://raw.githubusercontent.com/PompNetMohammadOfficial/Z-E-U-S/refs/heads/main/photos/wapp/3.jpg" width="100%" alt="مدیریت اکانت‌های کلودفلر در مینی‌اپ">
     </td>
     <td width="20%" valign="middle" align="center">
-      <img src="https://raw.githubusercontent.com/panel-zeus/Z-E-U-S/refs/heads/main/photos/status.png" width="100%" alt="صفحه وضعیت اشتراک کاربر">
+      <img src="https://raw.githubusercontent.com/PompNetMohammadOfficial/Z-E-U-S/refs/heads/main/photos/status.png" width="100%" alt="صفحه وضعیت اشتراک کاربر">
     </td>
   </tr>
 </table>
@@ -45,24 +45,24 @@
 <table width="100%">
   <tr>
     <td width="33.3%" valign="middle" align="center">
-      <img src="https://raw.githubusercontent.com/panel-zeus/Z-E-U-S/refs/heads/main/photos/1.png" width="100%" alt="ویرایش کاربر - پروتکل‌ها و محدودیت">
+      <img src="https://raw.githubusercontent.com/PompNetMohammadOfficial/Z-E-U-S/refs/heads/main/photos/1.png" width="100%" alt="ویرایش کاربر - پروتکل‌ها و محدودیت">
     </td>
     <td width="33.3%" valign="middle" align="center">
-      <img src="https://raw.githubusercontent.com/panel-zeus/Z-E-U-S/refs/heads/main/photos/2.png" width="100%" alt="ویرایش کاربر - پورت‌ها، آی‌پی تمیز و فرگمنت">
+      <img src="https://raw.githubusercontent.com/PompNetMohammadOfficial/Z-E-U-S/refs/heads/main/photos/2.png" width="100%" alt="ویرایش کاربر - پورت‌ها، آی‌پی تمیز و فرگمنت">
     </td>
     <td width="33.3%" valign="middle" align="center">
-      <img src="https://raw.githubusercontent.com/panel-zeus/Z-E-U-S/refs/heads/main/photos/3.png" width="100%" alt="ویرایش کاربر - پروکسی‌های VIP چندکشوره">
+      <img src="https://raw.githubusercontent.com/PompNetMohammadOfficial/Z-E-U-S/refs/heads/main/photos/3.png" width="100%" alt="ویرایش کاربر - پروکسی‌های VIP چندکشوره">
     </td>
   </tr>
   <tr>
     <td width="33.3%" valign="middle" align="center">
-      <img src="https://raw.githubusercontent.com/panel-zeus/Z-E-U-S/refs/heads/main/photos/wapp/4.jpg" width="100%" alt="مینی‌اپ - ترمیم اکانت و رفع ارور 1101">
+      <img src="https://raw.githubusercontent.com/PompNetMohammadOfficial/Z-E-U-S/refs/heads/main/photos/wapp/4.jpg" width="100%" alt="مینی‌اپ - ترمیم اکانت و رفع ارور 1101">
     </td>
     <td width="33.3%" valign="middle" align="center">
-      <img src="https://raw.githubusercontent.com/panel-zeus/Z-E-U-S/refs/heads/main/photos/wapp/5.jpg" width="100%" alt="مینی‌اپ - سنجش تاخیر و وضعیت پنل">
+      <img src="https://raw.githubusercontent.com/PompNetMohammadOfficial/Z-E-U-S/refs/heads/main/photos/wapp/5.jpg" width="100%" alt="مینی‌اپ - سنجش تاخیر و وضعیت پنل">
     </td>
     <td width="33.3%" valign="middle" align="center">
-      <img src="https://raw.githubusercontent.com/panel-zeus/Z-E-U-S/refs/heads/main/photos/wapp/6.jpg" width="100%" alt="مینی‌اپ - دانلود کلاینت‌ها">
+      <img src="https://raw.githubusercontent.com/PompNetMohammadOfficial/Z-E-U-S/refs/heads/main/photos/wapp/6.jpg" width="100%" alt="مینی‌اپ - دانلود کلاینت‌ها">
     </td>
   </tr>
 </table>
@@ -71,7 +71,7 @@
 
 <div align="center">
 
-[⚡️ ویژگی‌های کلیدی](#features) • [🚀 راهنمای دیپلوی سریع](#-راهنمای-دیپلوی-سریع) • [🔎 اسکنر آی‌پی تمیز](#-اسکنر-آی‌پی-تمیز) • [🛡️ پروکسی SOCKS5](#️-ساخت-پروکسی-socks5-اختصاصی-zeus-relay) • [❤️ حمایت](#-حمایت-و-دونیت) • [⚖️ لایسنس و کپی‌رایت](#license-copyright) • [Credits](#credits-section)
+[⚡️ ویژگی‌های کلیدی](#features) • [🚀 راهنمای دیپلوی سریع](#-راهنمای-دیپلوی-سریع) • [🔎 اسکنر آی‌پی تمیز](#-اسکنر-آی‌پی-تمیز) • [🛡️ پروکسی SOCKS5](#️-ساخت-پروکسی-socks5-اختصاصی-wolf-relay) • [❤️ حمایت](#-حمایت-و-دونیت) • [⚖️ لایسنس و کپی‌رایت](#license-copyright) • [Credits](#credits-section)
 </div>
 
 
@@ -108,7 +108,7 @@
 
 * 🎭 **یکپارچگی با Patterniha و `dialMode` چندگانه:** پشتیبانی از انتخاب همزمان چند روش `dialMode` (`Decoy222`، `oob.0`، `oob.0,0`، `ttl.10`) با افزودن خودکار IPv6 کلودفلر برای `oob`، جفت‌سازی هوشمند IP و SNI (تخصیص دقیق `188.114.99.0` به `chatgpt.com`)، بازگشت خودکار آی‌پی تمیز هنگام خاموش‌شدن `dialMode` و هشدارهای تداخل با JSON فرگمنت پیشرفته (`fm`)، سایفرهای سفارشی (`cs`) و ماسک‌گذاری TLS (`mask`).
 
-* 📱 **پشتیبانی از ArasClient، PattN و کلاینت‌های مدرن:** دریافت خودکار لینک دانلود آخرین نسخه یونیورسال **ArasClient**، **PattNG**، **PattN**، Hiddify، Karing و FlClash از گیت‌هاب، نام‌گذاری یک‌دست کانفیگ‌ها (`ZEUS | <Flag> | <User> | <Proto> | <Transport> | <Port>`) و خروجی ساب استاندارد/فشرده (`?client=standard` و `?profile=compact`).
+* 📱 **پشتیبانی از ArasClient، PattN و کلاینت‌های مدرن:** دریافت خودکار لینک دانلود آخرین نسخه یونیورسال **ArasClient**، **PattNG**، **PattN**، Hiddify، Karing و FlClash از گیت‌هاب، نام‌گذاری یک‌دست کانفیگ‌ها (`MASTER YOUSEF WOLF | <Flag> | <User> | <Proto> | <Transport> | <Port>`) و خروجی ساب استاندارد/فشرده (`?client=standard` و `?profile=compact`).
 
 * 🕵️ **شبیه‌ساز اثرانگشت (ClientHello):** جعل امضای TLS مرورگرها (کروم، سافاری، iOS، اندروید و Edge) برای جلوگیری از شناسایی توسط فیلترینگ.
 
@@ -148,9 +148,9 @@
 * 🔗 **پورتال‌های سلف‌سرویس:** ساخت خودکار لینک‌های ساب Base64 و متنی (سازگار با Hiddify)، فایل‌های YAML کلش/میهومو (`ws-opts`، `xhttp-opts`، `grpc-opts`)، QR Code و هدر `Subscription-Userinfo`.
 
 ### 🤖 استقرار و اتوماسیون
-* 🚀 **دیپلوی آسان با ربات تلگرام:** راه‌اندازی کامل دیتابیس D1 و پنل بدون نیاز به کدنویسی با ربات `@ZEUS_PANEL_BOT`.
+* 🚀 **نصب‌کننده تلگرام خارجی:** نصب خودکار فعلی به یک ربات قدیمی و خارج از پروژه وابسته است؛ این ربات بخشی از رابط MASTER YOUSEF WOLF نیست و بازبرند نشده است.
 
-* 🛡️ **رله اختصاصی زئوس (GOST):** اسکریپت شل یک‌خطی برای ساخت سریع پروکسی SOCKS5 اختصاصی روی سرورهای لینوکس (IPv4/IPv6).
+* 🛡️ **رله اختصاصی WOLF (GOST):** اسکریپت شل یک‌خطی برای ساخت سریع پروکسی SOCKS5 اختصاصی روی سرورهای لینوکس (IPv4/IPv6).
 
 * ☁️ **سازگاری با ورکر و پیجز:** طراحی بهینه‌شده طبق معماری سرورلس کلودفلر با استفاده از Connection Pooling و Queue Batching.
 
@@ -172,7 +172,7 @@
 <br>
 
 <a href="https://t.me/ZEUS_PANEL_BOT" target="_blank">
-<img src="https://img.shields.io/badge/Zeus_Telegram_Bot-Start_Bot-0088cc?style=for-the-badge&logo=telegram&logoColor=white" alt="Zeus Telegram Bot" height="40">
+<img src="https://img.shields.io/badge/Legacy_External_Installer-Start_Bot-0088cc?style=for-the-badge&logo=telegram&logoColor=white" alt="Legacy external installer" height="40">
 </a>
 
 </div>
@@ -181,7 +181,7 @@
 
 ## 🤖 دیپلوی از طریق ربات تلگرام
 
-1. 🌐 وارد **[ربات تلگرام زئوس](https://t.me/ZEUS_PANEL_BOT)** شوید و روی `Start` کلیک کنید.
+1. 🌐 وارد **[نصب‌کننده خارجی موجود](https://t.me/ZEUS_PANEL_BOT)** شوید و روی `Start` کلیک کنید.
 2. 👤 از منوی اصلی روی **"➕ Register Cloudflare Account"** کلیک کنید.
 3. 🔗 روی دکمه اینلاین **"🔑 Get Cloudflare Token"** کلیک کنید تا به اکانت کلودفلر خود هدایت شوید.
 4. 🟦 به پایین صفحه کلودفلر اسکرول کنید، روی دکمه آبی `Continue to summary` کلیک کنید و سپس `Create Token` را بزنید.
@@ -196,7 +196,7 @@
 ---
 
 
-# 🛡️ ساخت پروکسی SOCKS5 اختصاصی (Zeus Relay)
+# 🛡️ ساخت پروکسی SOCKS5 اختصاصی (WOLF Relay)
 
 یک اسکریپت bash اختصاصی برای استقرار فوری یک پروکسی SOCKS5 خصوصی و امن روی هر VPS لینوکسی (اوبونتو، دبیان، سنت‌او‌اس، راکی لینوکس) ارائه شده است. این کار به‌شدت برای کاربرانی که می‌خواهند پروکسی‌های مسکونی VIP برای مسیریابی ترافیک از طریق آی‌پی‌های تمیز و اختصاصی بسازند، توصیه می‌شود.
 
@@ -205,7 +205,7 @@
 <div dir="ltr" align="left">
 
 ```bash
-bash <(curl -Ls https://raw.githubusercontent.com/panel-zeus/Z-E-U-S/main/zeus-relay.sh | sed 's/\r$//')
+bash <(curl -Ls https://raw.githubusercontent.com/PompNetMohammadOfficial/Z-E-U-S/main/zeus-relay.sh | sed 's/\r$//')
 ```
 
 </div>
@@ -216,7 +216,7 @@ bash <(curl -Ls https://raw.githubusercontent.com/panel-zeus/Z-E-U-S/main/zeus-r
 
 # 🔎 اسکنر آی‌پی تمیز
 
-پنل زئوس دارای یک اسکنر آی‌پی محلی بسیار بهینه‌شده و چندنخی است. می‌توانید سریع‌ترین و پایدارترین آی‌پی‌های تمیز کلودفلر را مستقیماً از دستگاه خود با روش‌های زیر پیدا کنید:
+MASTER YOUSEF WOLF دارای یک اسکنر آی‌پی محلی بسیار بهینه‌شده و چندنخی است. می‌توانید سریع‌ترین و پایدارترین آی‌پی‌های تمیز کلودفلر را مستقیماً از دستگاه خود با روش‌های زیر پیدا کنید:
 
 ### 📱 کاربران موبایل (Pydroid 3 - اندروید)
 1. اپلیکیشن **[Pydroid 3](https://play.google.com/store/apps/details?id=ru.iiec.pydroid3)** را از فروشگاه گوگل‌پلی نصب کنید.
@@ -225,7 +225,7 @@ bash <(curl -Ls https://raw.githubusercontent.com/panel-zeus/Z-E-U-S/main/zeus-r
 <div dir="ltr" align="left">
 
 ```bash
-python -c "import urllib.request; req = urllib.request.Request('https://raw.githubusercontent.com/panel-zeus/Z-E-U-S/refs/heads/main/zeus-scanner.txt', headers={'User-Agent': 'Mozilla/5.0'}); exec(urllib.request.urlopen(req).read().decode('utf-8').split('---PYTH' + 'ON---')[1].split('---POWERSHELL---')[0].strip())"
+python -c "import urllib.request; req = urllib.request.Request('https://raw.githubusercontent.com/PompNetMohammadOfficial/Z-E-U-S/refs/heads/main/zeus-scanner.txt', headers={'User-Agent': 'Mozilla/5.0'}); exec(urllib.request.urlopen(req).read().decode('utf-8').split('---PYTH' + 'ON---')[1].split('---POWERSHELL---')[0].strip())"
 ```
 
 </div>
@@ -239,7 +239,7 @@ python -c "import urllib.request; req = urllib.request.Request('https://raw.gith
 <div dir="ltr" align="left">
 
 ```cmd
-powershell -ExecutionPolicy Bypass -Command "[Net.ServicePointManager]::SecurityProtocol = [Net.SecurityProtocolType]::Tls12 -bor [Net.SecurityProtocolType]::Tls13; $wc = New-Object System.Net.WebClient; $wc.Encoding = [System.Text.Encoding]::UTF8; $text = ($wc.DownloadString('https://raw.githubusercontent.com/panel-zeus/Z-E-U-S/refs/heads/main/zeus-scanner.txt') -split '---POWERSHELL---')[1].Trim(); [IO.File]::WriteAllText('zeus-scanner.ps1', $text, [System.Text.Encoding]::UTF8); .\zeus-scanner.ps1"
+powershell -ExecutionPolicy Bypass -Command "[Net.ServicePointManager]::SecurityProtocol = [Net.SecurityProtocolType]::Tls12 -bor [Net.SecurityProtocolType]::Tls13; $wc = New-Object System.Net.WebClient; $wc.Encoding = [System.Text.Encoding]::UTF8; $text = ($wc.DownloadString('https://raw.githubusercontent.com/PompNetMohammadOfficial/Z-E-U-S/refs/heads/main/zeus-scanner.txt') -split '---POWERSHELL---')[1].Trim(); [IO.File]::WriteAllText('zeus-scanner.ps1', $text, [System.Text.Encoding]::UTF8); .\zeus-scanner.ps1"
 ```
 
 </div>
@@ -265,11 +265,11 @@ powershell -ExecutionPolicy Bypass -Command "[Net.ServicePointManager]::Security
 
 <div align="center">
 
-<a href="https://www.star-history.com/?repos=panel-zeus%2FZ-E-U-S&type=date&legend=bottom-right">
+<a href="https://www.star-history.com/?repos=PompNetMohammadOfficial%2FZ-E-U-S&type=date&legend=bottom-right">
  <picture>
-   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=panel-zeus/Z-E-U-S&type=date&theme=dark&legend=bottom-right&sealed_token=r3Lb_3aKfu0utexFy3xJoisRGRSGS4OCoQg3ZS5TM1QCTppem2RU8sLiVsD6UQ38Ah92MwuZU_PjyQTFM5yY3rAw14WEjtonC70muFBH4RbXxBDGIy5iIw" />
-   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=panel-zeus/Z-E-U-S&type=date&legend=bottom-right&sealed_token=r3Lb_3aKfu0utexFy3xJoisRGRSGS4OCoQg3ZS5TM1QCTppem2RU8sLiVsD6UQ38Ah92MwuZU_PjyQTFM5yY3rAw14WEjtonC70muFBH4RbXxBDGIy5iIw" />
-   <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=panel-zeus/Z-E-U-S&type=date&legend=bottom-right&sealed_token=r3Lb_3aKfu0utexFy3xJoisRGRSGS4OCoQg3ZS5TM1QCTppem2RU8sLiVsD6UQ38Ah92MwuZU_PjyQTFM5yY3rAw14WEjtonC70muFBH4RbXxBDGIy5iIw" />
+   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=PompNetMohammadOfficial/Z-E-U-S&type=date&theme=dark&legend=bottom-right&sealed_token=r3Lb_3aKfu0utexFy3xJoisRGRSGS4OCoQg3ZS5TM1QCTppem2RU8sLiVsD6UQ38Ah92MwuZU_PjyQTFM5yY3rAw14WEjtonC70muFBH4RbXxBDGIy5iIw" />
+   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=PompNetMohammadOfficial/Z-E-U-S&type=date&legend=bottom-right&sealed_token=r3Lb_3aKfu0utexFy3xJoisRGRSGS4OCoQg3ZS5TM1QCTppem2RU8sLiVsD6UQ38Ah92MwuZU_PjyQTFM5yY3rAw14WEjtonC70muFBH4RbXxBDGIy5iIw" />
+   <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=PompNetMohammadOfficial/Z-E-U-S&type=date&legend=bottom-right&sealed_token=r3Lb_3aKfu0utexFy3xJoisRGRSGS4OCoQg3ZS5TM1QCTppem2RU8sLiVsD6UQ38Ah92MwuZU_PjyQTFM5yY3rAw14WEjtonC70muFBH4RbXxBDGIy5iIw" />
  </picture>
 </a>
 
@@ -279,7 +279,7 @@ powershell -ExecutionPolicy Bypass -Command "[Net.ServicePointManager]::Security
 
 ## <a id="license-copyright"></a>⚖️ لایسنس و کپی‌رایت
 
-**حق چاپ (c) ۲۰۲۶ مشارکت‌کنندگان پنل زئوس. تمامی حقوق محفوظ است.**
+**حق نشر و مجوز:** برای شرایط و حقوق اصلی به فایل [LICENSE](LICENSE) مراجعه کنید.
 
 این نرم‌افزار فقط برای **استفاده شخصی و غیرتجاری** ارائه شده است. با دانلود یا استفاده از این نرم‌افزار، با شرایط سخت‌گیرانه زیر موافقت می‌کنید:
 
@@ -295,6 +295,6 @@ powershell -ExecutionPolicy Bypass -Command "[Net.ServicePointManager]::Security
 این پنل در ابتدا توسط آراد و مورگان مفهوم‌سازی و نوشته شده است. نسخه فعلی نمایانگر یک تکرار گسترش‌یافته، بسیار بهینه‌شده و به‌شدت بازسازی‌شده از آن منطق اصلی است.
 
 * **نویسندگان اصلی:** مفهوم پایه و چارچوب اولیه متعلق به [AG-Morgan](https://github.com/AG-Morgan) و [aradava](https://github.com/aradava) است.
-* **نگهدارنده فعلی:** ارتقاهای سیستم، قابلیت‌های پیشرفته شبکه، بازطراحی رابط کاربری و زیرساخت دیپلوی خودکار توسط [PANEL_ZEUS](https://t.me/PANEL_ZEUS) توسعه و نگهداری شده است.
+* **نگهدارنده فعلی:** ارتقاهای سیستم، قابلیت‌های پیشرفته شبکه، بازطراحی رابط کاربری و زیرساخت دیپلوی خودکار توسط تیم توسعه POMP NET توسعه و نگهداری شده است.
 
 </div>
