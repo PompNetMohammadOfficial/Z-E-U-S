@@ -282,7 +282,7 @@ async function fetchWithFallback(path, options = {}) {
 	const ghPath = path.includes('?') ? path.substring(0, path.indexOf('?')) : path;
 	const urls = [
 		`https://raw.githubusercontent.com/PompNetMohammadOfficial/Z-E-U-S/refs/heads/wolf-zeus-integration/${ghPath}`,
-		`https://raw.githubusercontent.com/PompNetMohammadOfficial/Z-E-U-S/refs/heads/wolf-zeus-integration/${ghPath}`
+		`https://raw.githubusercontent.com/PompNetMohammadOfficial/Z-E-U-S/refs/heads/main/${ghPath}`
 	];
 	for (let attempt = 0; attempt < 2; attempt++) {
 		try {
@@ -11695,7 +11695,7 @@ ${COMMON_TOAST_HTML}
 			const ghPath = path.includes('?') ? path.substring(0, path.indexOf('?')) : path;
 			const urls = [
 				'https://raw.githubusercontent.com/PompNetMohammadOfficial/Z-E-U-S/refs/heads/wolf-zeus-integration/' + ghPath,
-				'https://raw.githubusercontent.com/PompNetMohammadOfficial/Z-E-U-S/refs/heads/wolf-zeus-integration/' + ghPath
+				'https://raw.githubusercontent.com/PompNetMohammadOfficial/Z-E-U-S/refs/heads/main/' + ghPath
 			];
 			for (let attempt = 0; attempt < 2; attempt++) {
 				try {
