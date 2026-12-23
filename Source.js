@@ -3725,7 +3725,7 @@ const DbService = {
 						}
 					}
 				}
-			} catch (e) { }
+			} catch (e) { throw e; }
 			for (const sql of [
 				"CREATE INDEX IF NOT EXISTS zeus_users_uuid ON users(uuid)",
 				"CREATE INDEX IF NOT EXISTS zeus_users_uuid_nocase ON users(uuid COLLATE NOCASE)",
