@@ -86,7 +86,10 @@ jobs:
           const runtimeSafetyChecks = [
             [source.indexOf('refs/heads/main/${ghPath}') < source.indexOf('refs/heads/wolf-zeus-integration/${ghPath}'), 'main must be the primary source fallback'],
             [!source.includes('ZEUS_XHTTP_DO) متصل نیست') && !source.includes('آپدیت پنل از ربات استفاده کنید'), 'legacy internal XHTTP binding text must not be user-facing'],
-            [source.includes('MASTER-YOUSEF-WOLF/1.0'), 'WOLF user agent marker is missing']
+            [source.includes('MASTER-YOUSEF-WOLF/1.0'), 'WOLF user agent marker is missing'],
+            [source.includes('await DbService.ensureSchema(env.DB);'), 'D1 schema initialization must fail closed'],
+            [source.includes('url.pathname === "/health" || url.pathname === "/healthz"'), 'D1 health endpoint is missing'],
+            [!source.includes('try { await DbService.ensureSchema(env.DB); } catch (e) { }'), 'D1 schema errors must not be swallowed']
           ];
           for (const [ok, message] of runtimeSafetyChecks) {
             if (!ok) throw new Error(message);
