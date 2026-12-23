@@ -6,6 +6,7 @@ on:
       - wolf-zeus-integration
       - wolf-docs-cleanup
       - wolf-deploy-safety
+      - wolf-runtime-safety
   pull_request:
     branches:
       - main
@@ -79,6 +80,14 @@ jobs:
           const mainFallback = 'refs/heads/main/';
           if (!source.includes(serverBranch) || !source.includes(mainFallback)) {
             throw new Error('Expected separate branch and main asset fallback paths.');
+          }
+          const runtimeSafetyChecks = [
+            [source.indexOf('refs/heads/main/${ghPath}') < source.indexOf('refs/heads/wolf-zeus-integration/${ghPath}'), 'main must be the primary source fallback'],
+            [!source.includes('ZEUS_XHTTP_DO) متصل نیست') && !source.includes('آپدیت پنل از ربات استفاده کنید'), 'legacy internal XHTTP binding text must not be user-facing'],
+            [source.includes('MASTER-YOUSEF-WOLF/1.0'), 'WOLF user agent marker is missing']
+          ];
+          for (const [ok, message] of runtimeSafetyChecks) {
+            if (!ok) throw new Error(message);
           }
           console.log('Branding and asset fallback checks passed.');
           NODE

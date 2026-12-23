@@ -281,8 +281,8 @@ async function readJsonBody(request) {
 async function fetchWithFallback(path, options = {}) {
 	const ghPath = path.includes('?') ? path.substring(0, path.indexOf('?')) : path;
 	const urls = [
-		`https://raw.githubusercontent.com/PompNetMohammadOfficial/Z-E-U-S/refs/heads/wolf-zeus-integration/${ghPath}`,
-		`https://raw.githubusercontent.com/PompNetMohammadOfficial/Z-E-U-S/refs/heads/main/${ghPath}`
+		"https://raw.githubusercontent.com/PompNetMohammadOfficial/Z-E-U-S/refs/heads/main/${ghPath}",
+		"https://raw.githubusercontent.com/PompNetMohammadOfficial/Z-E-U-S/refs/heads/wolf-zeus-integration/${ghPath}"
 	];
 	for (let attempt = 0; attempt < 2; attempt++) {
 		try {
@@ -2776,7 +2776,7 @@ const Router = {
 			try {
 				const cfHeaders = {
 					Authorization: "Bearer " + currentToken,
-					"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) ZeusPanel/1.0",
+					"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) MASTER-YOUSEF-WOLF/1.0",
 				};
 				const { isPages, scriptName, hostname } = this.detectPanelPlatform(env, url);
 				if (!currentAccountId) {
@@ -3452,7 +3452,7 @@ const Router = {
 						if (!xhttpApiAllowedPut && transports !== undefined && /\bxhttp\b/i.test(rawTransPutStr)) {
 							const hasOtherTrPut = /\b(ws|grpc)\b/i.test(rawTransPutStr);
 							if (!hasOtherTrPut) {
-								return new Response(JSON.stringify({ error: "بستر XHTTP روی این پنل Pages هنوز به Durable Object (ZEUS_XHTTP_DO) متصل نیست. لطفاً ابتدا از دکمه فعال‌سازی XHTTP یا آپدیت پنل از ربات استفاده کنید." }), { status: 400, headers: { "Content-Type": "application/json; charset=utf-8" } });
+								return new Response(JSON.stringify({ error: "بستر XHTTP برای این پنل هنوز آماده نیست؛ اتصال سرویس موردنیاز در تنظیمات استقرار کامل نشده است. فعلاً از WebSocket استفاده کنید یا پس از تکمیل تنظیمات توسط مدیر دوباره تلاش کنید." }), { status: 400, headers: { "Content-Type": "application/json; charset=utf-8" } });
 							}
 						}
 						const existingUser = await env.DB.prepare("SELECT uuid, connection_type, transports, dial_mode FROM users WHERE username = ?").bind(username).first();
@@ -3641,7 +3641,7 @@ const Router = {
 						}
 						const rawTransPostStr = Array.isArray(transports) ? transports.join(",") : String(transports || "");
 						if (!xhttpApiAllowedPost && transports !== undefined && /\bxhttp\b/i.test(rawTransPostStr) && !/\b(ws|grpc)\b/i.test(rawTransPostStr)) {
-							return new Response(JSON.stringify({ error: "بستر XHTTP روی این پنل Pages هنوز به Durable Object (ZEUS_XHTTP_DO) متصل نیست. لطفاً ابتدا از دکمه فعال‌سازی XHTTP یا آپدیت پنل از ربات استفاده کنید." }), { status: 400, headers: { "Content-Type": "application/json; charset=utf-8" } });
+							return new Response(JSON.stringify({ error: "بستر XHTTP برای این پنل هنوز آماده نیست؛ اتصال سرویس موردنیاز در تنظیمات استقرار کامل نشده است. فعلاً از WebSocket استفاده کنید یا پس از تکمیل تنظیمات توسط مدیر دوباره تلاش کنید." }), { status: 400, headers: { "Content-Type": "application/json; charset=utf-8" } });
 						}
 						const trojanHash = sha224Pure(finalUuid);
 						const finalDialModePost = dial_mode ? Array.from(new Map(String(dial_mode).split(/\r?\n/).map(d => d.trim()).filter(Boolean).map(d => [d.toLowerCase(), d])).values()).join("\n") || null : null;
@@ -11694,8 +11694,8 @@ ${COMMON_TOAST_HTML}
 		async function fetchWithFallbackUI(path, options = {}) {
 			const ghPath = path.includes('?') ? path.substring(0, path.indexOf('?')) : path;
 			const urls = [
-				'https://raw.githubusercontent.com/PompNetMohammadOfficial/Z-E-U-S/refs/heads/wolf-zeus-integration/' + ghPath,
-				'https://raw.githubusercontent.com/PompNetMohammadOfficial/Z-E-U-S/refs/heads/main/' + ghPath
+				"https://raw.githubusercontent.com/PompNetMohammadOfficial/Z-E-U-S/refs/heads/main/" + ghPath,
+				"https://raw.githubusercontent.com/PompNetMohammadOfficial/Z-E-U-S/refs/heads/wolf-zeus-integration/" + ghPath
 			];
 			for (let attempt = 0; attempt < 2; attempt++) {
 				try {
